@@ -11,7 +11,7 @@ return {
         },
     },
     config = function()
-        local opencode_cmd = "opencode --port"
+        local opencode_cmd = "opencode"
         local opencode_width = 69
         local opencode_buf
 
@@ -112,7 +112,7 @@ return {
         local opencode = require("opencode")
 
         vim.keymap.set({ "n", "x" }, "<leader>oa", function()
-            opencode.ask("@this: ", { submit = true })
+            opencode.ask("@this: ")
         end, { desc = "Ask opencode" })
 
         vim.keymap.set({ "n", "x" }, "<leader>op", function()

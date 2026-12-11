@@ -62,6 +62,8 @@ Leader key: `Space`
 
 | Shortcut | Mode | What it does |
 | --- | --- | --- |
+| `<C-o>` | Normal | Jump back to a previous cursor location, even across files. |
+| `<C-i>` | Normal | Jump forward to the next cursor location in the jump list. |
 | `<C-k>` / `<C-j>` | Normal | Next/previous quickfix item. |
 | `<leader>k` / `<leader>j` | Normal | Next/previous location-list item. |
 | `<leader>tt` | Normal | Toggle Trouble. |
